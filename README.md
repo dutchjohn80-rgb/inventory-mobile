@@ -1,17 +1,137 @@
-# inventory_app
+# 🚀 Inventory Management System (Fullstack + Mobile)
 
-A new Flutter project.
+This project is a complete **fullstack inventory management system** with:
 
-## Getting Started
+* 🌐 Web application (React)
+* 📱 Mobile application (Flutter)
+* ⚙️ Backend API (Laravel)
+* ☁️ Cloud deployment (Railway + Vercel)
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🧱 Project Structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 🔹 1. Backend (Laravel API)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Handles authentication (Laravel Sanctum)
+* Provides REST API for products
+* Connected to MySQL database
+* Deployed on Railway
+
+🔗 **Live API:**
+https://inventory-api-production-8068.up.railway.app/api
+
+📂 Repository:
+`inventory-api`
+
+---
+
+### 🔹 2. Web App (React)
+
+* Modern UI with Tailwind CSS
+* Login & Register system
+* Token-based authentication
+* Full CRUD for products
+
+🔗 **Live Web App:**
+
+* https://nventory-web-five-sooty.vercel.app
+* https://inventory-web-git-main-dutchjohn80-rgbs-projects.vercel.app
+* https://inventory-1r1z2j148-dutchjohn80-rgbs-projects.vercel.app
+
+📂 Repository:
+`inventory-web`
+
+---
+
+### 🔹 3. Mobile App (Flutter)
+
+* Login & Register
+* Token storage (SharedPreferences)
+* Auto-login system
+* View and add products
+* Connected to same Laravel API
+
+📂 Repository:
+`inventory-mobile`
+
+---
+
+## 🔐 Authentication
+
+* Implemented using **Laravel Sanctum**
+* Token-based authentication
+* Shared across:
+
+  * React (Web)
+  * Flutter (Mobile)
+
+---
+
+## ⚙️ Tech Stack
+
+### Backend:
+
+* Laravel
+* MySQL
+* Sanctum Auth
+
+### Frontend (Web):
+
+* React
+* Tailwind CSS
+
+### Mobile:
+
+* Flutter
+* HTTP package
+
+### Deployment:
+
+* Railway (Backend)
+* Vercel (Frontend)
+
+---
+
+## ✨ Features
+
+* User Registration & Login
+* Secure API authentication
+* Product management (CRUD)
+* Cross-platform (Web + Mobile)
+* Live deployment
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots here (Web + Mobile UI)
+
+---
+
+## 🧠 What I Learned
+
+* Building REST APIs with Laravel
+* Token-based authentication
+* Connecting multiple frontends to one backend
+* Deploying fullstack apps (Railway + Vercel)
+* Building cross-platform apps with Flutter
+
+---
+
+## 🚀 Future Improvements
+
+* Pagination & search
+* Role-based access (admin/user)
+* Notifications
+* Better UI/UX
+* Analytics
+
+---
+
+## 👨‍💻 Author
+
+Your Name
+GitHub: https://github.com/your-username
+
+---
